@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NSoft Tech | Architecting the Digital Future</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo-container" onclick="showPage('home')">
+            <img src="logo-light.png" alt="NSoft Tech" class="logo-img logo-light">
+            <img src="logo-dark.png" alt="NSoft Tech" class="logo-img logo-dark">
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a onclick="showPage('home')">Home</a></li>
+            <li><a onclick="showPage('about')">About Us</a></li>
+            <li><a onclick="showPage('services')">Services</a></li>
+            <li><a onclick="showPage('pricing')">Pricing</a></li>
+            <li><a onclick="showPage('contact')">Contact</a></li>
+        </ul>
+        <div class="controls">
+            <button id="themeToggle" title="Toggle Dark Mode">🌙</button>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="active">
+        <div class="hero-banner">
+            <h1>Architecting Digital Growth</h1>
+            <p>Your premier partner for custom software, cloud mastery, and enterprise-grade security.</p>
+            <button class="btn" style="margin-top:2rem;" onclick="showPage('contact')">Start Your Project</button>
+        </div>
+        
+        <div class="content-wrap">
+            <h2 style="text-align:center;">Why Industry Leaders Choose Us</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Proven Expertise</h3>
+                    <p>Over a decade of experience delivering complex ERP and CRM solutions across 15+ industries.</p>
+                </div>
+                <div class="card">
+                    <h3>Agile Approach</h3>
+                    <p>Fast deployment cycles ensuring your product reaches the market before the competition.</p>
+                </div>
+                <div class="card">
+                    <h3>Global Support</h3>
+                    <p>Round-the-clock technical monitoring and dedicated account managers for every client.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 6rem; background: var(--primary); color: white; padding: 4rem; border-radius: 20px; text-align: center;">
+                <h2>Trusted by 500+ Global Clients</h2>
+                <p style="margin: 1rem 0 2rem; font-style: italic;">"NSoft Tech transformed our legacy systems into a modern cloud powerhouse in record time."</p>
+                <strong>- CEO, Global Logistics Inc.</strong>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="hero-banner" style="background: linear-gradient(135deg, #1e293b 0%, #4f46e5 100%);">
+            <h1>Our Story & Mission</h1>
+            <p>Tracing our roots from a small tech startup to a global IT powerhouse.</p>
+        </div>
+        <div class="content-wrap">
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; align-items: center;">
+                <div>
+                    <h2>Defining Excellence Since 2010</h2>
+                    <p>NSoft Tech was founded on the principle that technology should be accessible, scalable, and above all, human-centric. We don't just write code; we build the infrastructure that allows businesses to breathe and grow.</p>
+                    <p style="margin-top:1rem;">Our team of 200+ developers worldwide works tirelessly to stay ahead of the curve in AI, Blockchain, and Quantum computing research.</p>
+                </div>
+                <div class="card" style="background: var(--primary); color: white;">
+                    <h3>Our Core Values</h3>
+                    <ul style="margin-top:1rem; list-style:none; line-height: 2.5;">
+                        <li>🚀 Unrelenting Innovation</li>
+                        <li>🤝 Radical Transparency</li>
+                        <li>🛡️ Security First Mindset</li>
+                        <li>🌍 Sustainability in Tech</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="grid" style="margin-top: 4rem; text-align: center;">
+                <div class="card"><h2>15+</h2><p>Years Experience</p></div>
+                <div class="card"><h2>500+</h2><p>Clients Worldwide</p></div>
+                <div class="card"><h2>24/7</h2><p>Technical Support</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="hero-banner" style="background: linear-gradient(135deg, #4338ca 0%, #6366f1 100%);">
+            <h1>World-Class IT Services</h1>
+            <p>Comprehensive solutions designed to solve your most complex technical hurdles.</p>
+        </div>
+        <div class="content-wrap">
+            <div class="grid">
+                <div class="card"><div style="font-size: 2rem; margin-bottom: 1rem;">☁️</div><h3>Cloud Strategy</h3><p>Architecture design, migration, and 24/7 serverless management for optimized overhead.</p></div>
+                <div class="card"><div style="font-size: 2rem; margin-bottom: 1rem;">📱</div><h3>Custom Web/App</h3><p>Full-stack development using React, Node.js, and Swift for seamless user experiences.</p></div>
+                <div class="card"><div style="font-size: 2rem; margin-bottom: 1rem;">🤖</div><h3>Data Analytics</h3><p>Transform raw data into actionable business intelligence with our AI-driven pipelines.</p></div>
+                <div class="card"><div style="font-size: 2rem; margin-bottom: 1rem;">🛡️</div><h3>Cyber Resilience</h3><p>Advanced penetration testing and zero-trust architecture implementation.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <div class="hero-banner" style="background: linear-gradient(135deg, #0f172a 0%, #334155 100%);">
+            <h1>Transparent Plans</h1>
+            <p>No hidden fees. Just high-quality engineering delivered on your terms.</p>
+        </div>
+        <div class="content-wrap">
+            <div class="grid">
+                <div class="card">
+                    <h3>Starter</h3>
+                    <h2 style="color:var(--primary); font-size: 2.5rem; margin: 1rem 0;">$1,499<span style="font-size:1rem; color:var(--text-light);">/mo</span></h2>
+                    <p>Perfect for MVPs and small scale apps. Includes 1 dedicated dev and basic hosting.</p>
+                    <button class="btn" style="width:100%; margin-top:2rem;">Get Started</button>
+                </div>
+                <div class="card" style="border: 2px solid var(--primary); transform: scale(1.05);">
+                    <div style="background: var(--primary); color: white; padding: 4px 12px; border-radius: 20px; display: inline-block; font-size: 0.8rem; margin-bottom: 1rem;">Most Popular</div>
+                    <h3>Enterprise</h3>
+                    <h2 style="color:var(--primary); font-size: 2.5rem; margin: 1rem 0;">$4,999<span style="font-size:1rem; color:var(--text-light);">/mo</span></h2>
+                    <p>Full-scale support with 3 devs, premium security, and 24/7 priority response.</p>
+                    <button class="btn" style="width:100%; margin-top:1.5rem;">Get Started</button>
+                </div>
+                <div class="card">
+                    <h3>Custom</h3>
+                    <h2 style="color:var(--primary); font-size: 2.5rem; margin: 1rem 0;">Inquiry</h2>
+                    <p>For large scale government or multinational projects requiring on-site teams.</p>
+                    <button class="btn" style="width:100%; margin-top:2rem;" onclick="showPage('contact')">Talk to Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="hero-banner">
+            <h1>Get In Touch</h1>
+            <p>Ready to build the future? Our consultants are standing by.</p>
+        </div>
+        <div class="content-wrap">
+            <div style="max-width:800px; margin: 0 auto; background: var(--card-bg); padding: 3rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <form onsubmit="event.preventDefault(); alert('Thank you! We will contact you shortly.');">
+                    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+                        <input type="text" placeholder="Your Name" required style="width:100%; padding:1rem; border-radius:8px; border:1px solid #ddd; background: var(--bg); color: var(--text);">
+                        <input type="email" placeholder="Email Address" required style="width:100%; padding:1rem; border-radius:8px; border:1px solid #ddd; background: var(--bg); color: var(--text);">
+                    </div>
+                    <select style="width:100%; padding:1rem; margin-bottom: 1rem; border-radius:8px; border:1px solid #ddd; background: var(--bg); color: var(--text);">
+                        <option>General Inquiry</option>
+                        <option>Project Quote</option>
+                        <option>Partnership</option>
+                    </select>
+                    <textarea placeholder="Tell us about your project" rows="5" style="width:100%; padding:1rem; margin-bottom:1rem; border-radius:8px; border:1px solid #ddd; background: var(--bg); color: var(--text);"></textarea>
+                    <button class="btn" style="width:100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <img src="logo-light.png" alt="NSoft Tech" style="height:60px; margin-bottom:1rem;" class="logo-img logo-light">
+                <img src="logo-dark.png" alt="NSoft Tech" style="height:66px; margin-bottom:1rem;" class="logo-img logo-dark">
+                <p>Architecting the digital future through innovative code and reliable infrastructure solutions.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <li><a onclick="showPage('about')" style="cursor:pointer">About Us</a></li>
+                <li><a onclick="showPage('services')" style="cursor:pointer">Services</a></li>
+                <li><a onclick="showPage('pricing')" style="cursor:pointer">Pricing</a></li>
+                <li><a onclick="showPage('contact')" style="cursor:pointer">Contact</a></li>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>📧 contact@nsofttech.com</p>
+                <p>📞 +1 (800) NSW-TECH</p>
+                <p>📍 123 Tech Avenue, Silicon Valley</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 NSoft Tech Global. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
